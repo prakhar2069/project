@@ -1,0 +1,9 @@
+{
+    "name": "my/project",
+    "description": "My project description",
+    "version": "1.0.0",
+    "require": {
+        "php": "^7.4",
+        "symfony/console": "^5.4"
+    }
+}
